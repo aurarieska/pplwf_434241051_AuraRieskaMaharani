@@ -1,0 +1,57 @@
+<!-- kode dijadikan komentar agar tidak dijalankan karena sudah punya code login baru, ini hanya sebgaai arsip belajar
+<html> 
+    <head> 
+        <title>Halaman Login</title> 
+    </head> 
+    <body> -->
+
+        <!-- komentar real
+        <form> = membuat form input dari user dan mengirimnya ke server
+        action =  menentukan file yang akna menerima data form
+        method = memnetukan metode ketika data form dikirim 
+        method="get" mengirim data form ke server melalui URL sebagai query string.
+        -->
+
+        <!---
+        <form action="login_get.php" method="get"> 
+        -->
+
+            <!-- komentar real
+            type="text" = membuat input teks biasa.
+            name = menjadi nama/key data yang dikirim ke server
+            placeholder = petunjuk (pesan default saat masih blm diisi)
+            -->
+            <!--
+            <input type="text" name="username" placeholder="Username" required> 
+            -->
+
+            <!--
+            komentar real 
+            type="password" = membuat input untuk password (karakter yg diketik disamarkan)-->
+            <!--
+            <input type="password" name="password" placeholder="Password" required> 
+            -->
+
+            <!-- komentar real
+            type="submit" =  membuat tombol untuk mengirimkan seluruh data form.-->
+            <!-- <input type="submit" value="Login"> 
+             
+        </form> 
+    </body> 
+</html>
+-->
+
+<!-- komentar real
+notes :
+<input type="password" name="password">
+
+name="password"
+
+Kemudian di PHP:
+$password = $_GET['password'];
+
+jadi, name="password" != $password, tapi harus disimpan dulu dalam atribut dengan berbagai method
+
+PENTING: Metode pengambilan data di PHP harus disesuaikan
+dengan method pengiriman pada form HTML.
+-->
