@@ -19,3 +19,8 @@
 2026-11-30 19:38:47 AKSES email=aura@gmail.com method=GET url=/dashboard.php
 2026-11-30 19:39:16 LOGIN email=augasjgskd@gmail.com status=GAGAL ip=::1
 2026-11-30 19:39:21 AKSES email=aura@gmail.com method=GET url=/dashboard.php
+2026-12-03 04:58:29 LOGIN email=auraries@gmail.com status=SUKSES ip=::1
+2026-12-03 04:58:29 AKSES email=auraries@gmail.com method=GET url=/dashboard.php
+2026-12-03 04:58:49 LOGIN email=auraries@gmail.com status=SUKSES ip=::1
+2026-12-03 04:58:49 AKSES email=auraries@gmail.com method=GET url=/dashboard.php
+2026-12-03 04:58:56 LOGOUT email=auraries@gmail.com

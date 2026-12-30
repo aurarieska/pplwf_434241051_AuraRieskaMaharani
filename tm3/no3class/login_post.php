@@ -40,7 +40,6 @@
         header("Location: login.php"); 
         exit(); 
     } 
-  
 
     // ========== LOGIN BERHASIL: Buat session user ==========
     mulai_session(); 
@@ -52,6 +51,8 @@
         'email'     => $user->get_email(), 
         'logged_in' => true 
     ); 
+
+    // cara pakai ulang --> $namaVariabel = $_SESSION['namaSession']['namaKolom'], atau dimasukkin lgsg sebagai array atau parameter fungsi
   
     catat_log("LOGIN", ["email" => $username, "status" => "SUKSES", "ip" => $_SERVER['REMOTE_ADDR']]); 
     pg_close($dbconn); 

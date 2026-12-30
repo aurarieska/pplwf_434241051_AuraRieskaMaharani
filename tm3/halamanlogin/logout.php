@@ -6,10 +6,10 @@
     mulai_session();
 
     // Mengambil email pengguna sebelum session dihapus untuk dicatat ke log.
-    $email = $_SESSION['email'] ?? '';
+    $email = $_SESSION['user']['email'] ?? '';
 
     // Mencatat aktivitas logout ke file log.
-    catat_log($email, "LOGOUT");
+     catat_log("LOGOUT", ["email" => $email]);
 
     // Menghapus seluruh data session pengguna.
     session_unset();

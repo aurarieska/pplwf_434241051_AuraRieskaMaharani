@@ -4,7 +4,9 @@ class Role {
     private string $nama_role; 
     private bool   $status; 
   
-    public function set_role(int $idrole, string $nama_role, bool $status): void { 
+    //parameter fungsi adalah nilai dari luar
+    public function set_role(int $idrole, string $nama_role, bool $status): void {  
+        //namaVariabel adalah nilai dari luar dan $namaVariabel adalah namaVariabel dalam kelas
         $this->idrole    = $idrole; 
         $this->nama_role = $nama_role; 
         $this->status    = $status; 

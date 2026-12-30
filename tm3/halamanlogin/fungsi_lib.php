@@ -123,6 +123,9 @@
     *         maupun query tidak berhasil.
     */
     function cari_user_by_email($dbconn, string $email): ?array { 
+        //sebelum parameter query 
+        // "SELECT * FROM "user" WHERE email = '$name'";
+
         // Query untuk mengambil seluruh data user yang memiliki email sesuai parameter $1.
         $query  = 'SELECT * FROM "user" WHERE email = $1'; 
 
