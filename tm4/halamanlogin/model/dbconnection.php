@@ -5,7 +5,7 @@ class DBconnection {
     private string $dbname   = "kuliah_wf_2025";
     private string $username = "postgres";
 
-    private string $password = // "mumetkabeh32";
+    private string $password = // sesuai password db;
     private $dbconn = null;
 
     public function __construct() {

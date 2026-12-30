@@ -4,7 +4,7 @@ $host     = "localhost";
 $port     = "5432"; 
 $dbname   = "kuliah_wf_2025"; 
 $user     = "postgres"; 
-$password = "mumetkabeh32"; 
+$password = // sesuaikan password db ; 
 
 // command pg_connect() untuk mencoba membuat koneksi ke PostgreSQL
 // dengan menggunakan informasi host, port, nama database, user, dan password
