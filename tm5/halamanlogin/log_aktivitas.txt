@@ -1,0 +1,18 @@
+2026-12-31 02:05:29 REGISTRASI email=dokter.andi@mail.com iduser=11
+2026-12-31 02:10:03 REGISTRASI email=siti@mail.com iduser=12
+2026-12-31 03:23:59 LOGIN email=aurariru@gmail.com status=SUKSES ip=::1
+2026-12-31 03:23:59 AKSES email=aurariru@gmail.com method=GET url=/halamanlogin/dashboard.php
+2026-12-31 03:24:02 AKSES email=aurariru@gmail.com method=GET url=/halamanlogin/dashboard.php
+2026-12-31 05:14:07 REGISTRASI email=siti@mail.com iduser=13
+2026-12-31 07:11:24 REGISTRASI email=siti@mail.com iduser=14
+2026-12-31 07:16:01 LOGOUT email=aurariru@gmail.com
+2026-12-31 07:16:42 REGISTRASI email=mingyuganteng@gmail.com iduser=15
+2026-12-31 07:21:04 LOGIN email=siti@gmail.com status=GAGAL ip=::1
+2026-12-31 07:21:15 LOGIN email=siti@mail.com status=SUKSES ip=::1
+2026-12-31 07:21:15 AKSES email=siti@mail.com method=GET url=/halamanlogin/dashboard.php
+2026-12-31 07:22:04 AKSES email=siti@mail.com method=GET url=/halamanlogin/dashboard.php
+2026-12-31 07:22:07 LOGOUT email=siti@mail.com
+2026-12-31 07:22:21 LOGIN email=mingyuganteng@gmail.com status=SUKSES ip=::1
+2026-12-31 07:22:21 AKSES email=mingyuganteng@gmail.com method=GET url=/halamanlogin/dashboard.php
+2026-12-31 07:25:01 LOGIN email=siti@mail.com status=GAGAL ip=::1
+2026-12-31 07:25:37 LOGIN email=siti@mail.com status=GAGAL ip=::1
