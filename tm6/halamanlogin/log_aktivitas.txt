@@ -1,0 +1,5 @@
+2027-01-01 06:45:55 REGISTRASI email=aurar@gmail.com iduser=16
+2027-01-01 06:46:37 LOGIN email=aurar@gmail.com status=GAGAL ip=::1
+2027-01-01 06:47:09 LOGIN email=aurar@gmail.com status=SUKSES ip=::1
+2027-01-01 06:47:09 AKSES email=aurar@gmail.com method=GET url=/tm6/halamanlogin/dashboard.php
+2027-01-01 06:47:13 AKSES email=aurar@gmail.com method=GET url=/tm6/halamanlogin/dashboard.php
